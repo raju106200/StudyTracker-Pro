@@ -52,6 +52,12 @@ Add your Netlify deployment URL here.
 - Maintain daily learning goals.
 - Stay motivated throughout the learning journey.
 
+## 🌐 Live Demo
+
+🚀 **[Study Tracker Pro – Visit Website](https://rjstudytracker-pro.netlify.app/)**
+
+Experience the live Study Tracker Pro dashboard!
+
 ## 👨‍💻 Developer
 
 **Raju Jadhav**

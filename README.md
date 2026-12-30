@@ -40,24 +40,6 @@ StudyTracker-Pro/
 └── README.md
 ```
 
-## 🚀 How to Run
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/raju106200/StudyTracker-Pro.git
-```
-
-**2. Open the project folder**
-
-```bash
-cd StudyTracker-Pro
-```
-
-**3. Run the application**
-
-Open `index.html` in your preferred web browser.
-
 ## 🌐 Live Demo
 
 Add your Netlify deployment URL here.
